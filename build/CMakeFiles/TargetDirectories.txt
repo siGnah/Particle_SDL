@@ -1,0 +1,3 @@
+/data/data/com.termux/files/home/Projects/c++/Particle_SDL/build/CMakeFiles/particle_sim.dir
+/data/data/com.termux/files/home/Projects/c++/Particle_SDL/build/CMakeFiles/edit_cache.dir
+/data/data/com.termux/files/home/Projects/c++/Particle_SDL/build/CMakeFiles/rebuild_cache.dir
