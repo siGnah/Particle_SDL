@@ -12,3 +12,8 @@ add_executable(particle_sim
 target_compile_features(particle_sim PRIVATE cxx_std_20)
 find_package(SDL3 REQUIRED CONFIG)
 target_link_libraries(particle_sim PRIVATE SDL3::SDL3)
+
+add_custom_target(run
+  COMMAND particle_sim
+  DEPENDS particle_sim
+)
